@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AES-256-GCM encryption and decryption application">
+
+    <title>Encryption and Decryption</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Encryption and Decryption</h1>
+
+        <label for="message">
+            Enter the text for encryption and decryption
+        </label>
+
+        <textarea
+            id="message"
+            placeholder="Enter your message here..."
+        ></textarea>
+
+
+        <label for="secretKey">
+            Enter Secret Key
+        </label>
+
+        <input
+            type="password"
+            id="secretKey"
+            placeholder="Enter a strong password"
+            autocomplete="off"
+        >
+
+
+        <p class="security-note">
+            Your password is never stored.
+        </p>
+
+
+        <div class="buttons">
+
+            <button
+                id="encryptBtn"
+                class="encrypt"
+            >
+                ENCRYPT
+            </button>
+
+
+            <button
+                id="decryptBtn"
+                class="decrypt"
+            >
+                DECRYPT
+            </button>
+
+        </div>
+
+
+        <button
+            id="resetBtn"
+            class="reset"
+        >
+            RESET
+        </button>
+
+    </div>
+
+
+    <!-- Result Modal -->
+
+    <div
+        id="resultModal"
+        class="modal"
+    >
+
+        <div
+            id="resultBox"
+            class="result-box"
+        >
+
+            <h2 id="resultTitle">
+                Result
+            </h2>
+
+
+            <textarea
+                id="resultText"
+                readonly
+            ></textarea>
+
+
+            <button
+                id="copyBtn"
+                class="copy"
+            >
+                COPY
+            </button>
+
+
+            <button
+                id="closeBtn"
+                class="close"
+            >
+                CLOSE
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,329 @@
+* {
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: gray;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* Main Container */
+
+.container {
+
+    width: 420px;
+
+    min-height: 440px;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Heading */
+
+h1 {
+
+    text-align: center;
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Labels */
+
+label {
+
+    display: block;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+
+    margin-bottom: 8px;
+}
+
+
+/* Message */
+
+#message {
+
+    width: 100%;
+
+    height: 120px;
+
+    padding: 10px;
+
+    resize: none;
+
+    border: 2px solid #555;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    font-family: Arial, sans-serif;
+}
+
+
+#message:focus,
+#secretKey:focus {
+
+    outline: none;
+
+    border-color: #0066ff;
+}
+
+
+/* Secret Key */
+
+#secretKey {
+
+    width: 100%;
+
+    padding: 10px;
+
+    border: 2px solid #555;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+/* Security Note */
+
+.security-note {
+
+    margin-top: 7px;
+
+    font-size: 12px;
+
+    color: #555;
+
+    text-align: center;
+}
+
+
+/* Buttons */
+
+.buttons {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 25px;
+}
+
+
+button {
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 5px;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+button:hover {
+
+    opacity: 0.8;
+
+    transform: translateY(-1px);
+}
+
+
+button:active {
+
+    transform: translateY(0);
+}
+
+
+/* Encrypt */
+
+.encrypt {
+
+    background-color: red;
+}
+
+
+/* Decrypt */
+
+.decrypt {
+
+    background-color: green;
+}
+
+
+/* Reset */
+
+.reset {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    background-color: blue;
+}
+
+
+/* Modal */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color:
+        rgba(0, 0, 0, 0.65);
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* Result Box */
+
+.result-box {
+
+    width: 400px;
+
+    min-height: 280px;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    background-color: pink;
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.4);
+}
+
+
+.result-box h2 {
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Result Text */
+
+#resultText {
+
+    width: 100%;
+
+    height: 150px;
+
+    padding: 10px;
+
+    resize: none;
+
+    border: 2px solid #555;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    font-family: monospace;
+
+    word-break: break-all;
+}
+
+
+/* Result Buttons */
+
+.copy {
+
+    background-color: #673ab7;
+
+    margin-top: 10px;
+}
+
+
+.close {
+
+    background-color: black;
+
+    margin-top: 10px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .container {
+
+        width: 95%;
+    }
+
+
+    .result-box {
+
+        width: 95%;
+    }
+
+
+    .buttons {
+
+        gap: 10px;
+    }
+
+
+    .buttons button {
+
+        width: 50%;
+
+        padding: 11px 5px;
+    }
+}
